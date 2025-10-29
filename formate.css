@@ -1,0 +1,60 @@
+.jandiv{
+    display: flex;
+}
+.jandiv1{
+    background-color: whitesmoke;
+    justify-content: space-around;
+}
+.jandiv2{
+    background-color: whitesmoke;
+    justify-content: space-around;
+}
+.jandiv3{
+    background-color: whitesmoke;
+    justify-content: space-around;
+}
+.edit{
+    justify-content: space-around;
+    margin-right: 40px;
+}
+body{
+    background-color: brown;
+    margin-left: 80px;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    justify-content: space-around;
+}
+.AA{
+    color: blue;
+    fo
+}
+.BB{
+    color: orangered;
+}
+.CC{
+    color: green;
+}
+
+button{
+    justify-content: space-between;
+}
+.green{
+    font-size: 20px;
+    justify-content: space-around;
+}
+.post{
+    font-size: 30px;
+    
+}
+p{
+    justify-content: space-around;
+    margin-left: 50px;
+}
+.footer{
+    margin-left: 50px;
+    font-size: 30px;
+}
+
+button{
+    font-size: 15px;
+}
